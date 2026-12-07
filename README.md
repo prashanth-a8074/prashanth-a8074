@@ -1,27 +1,31 @@
 
-<h1 align="center">Hi, I'm Prashanth 👋</h1>
+<h1 align="center">Hi 👋, I'm Prashanth</h1>
 
-<h3 align="center">Electronics and Communication Engineering | Aspiring Software & Embedded Engineer</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=ECE+Engineer+%7C+2027+Batch;Software+Development+%7C+Embedded+Systems;Python+%7C+C%2B%2B+%7C+JavaScript;AI%2FML+%7C+IoT+%7C+Data+Analytics;Always+Learning+and+Building" alt="Typing SVG" />
-</p>
+<h3 align="center">Electronics & Communication Engineering | Software & Embedded Systems Enthusiast</h3>
 
 <p align="center">
   <a href="https://github.com/prashanth-a8074">
-    <img src="https://komarev.com/ghpvc/?username=prashanth-a8074&label=Profile%20Views&color=blue&style=flat" alt="Profile Views" />
+    <img src="https://img.shields.io/badge/GitHub-prashanth--a8074-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
   </a>
+  <a href="https://linkedin.com/in/ache-prashanth">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=ECE+Engineer+%7C+2027+Batch;Python+%7C+C%2B%2B+%7C+JavaScript;Embedded+Systems+%7C+IoT;AI%2FML+%7C+Data+Analytics;Learning+%26+Building+Projects" alt="Typing SVG" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech in Electronics and Communication Engineering — 2027 Batch
-- 🧠 Exploring AI/ML, Data Analytics, Software Development and Embedded Systems
-- 🔧 Interested in practical solutions connecting software and hardware
-- 🌱 Continuously learning, building projects and improving my engineering skills
-- 💻 GitHub: [@prashanth-a8074](https://github.com/prashanth-a8074)
+- 🎓 B.Tech Electronics and Communication Engineering — 2027 Batch
+- 💻 Interested in Software Development, Embedded Systems, IoT, and AI
+- 🌱 Currently learning JavaScript and Data Analytics
+- 🔧 Enjoy building software and hardware-based projects
+- 🎯 Focused on improving my programming and engineering skills
+- 📫 GitHub: [@prashanth-a8074](https://github.com/prashanth-a8074)
 - 🔗 LinkedIn: [ache-prashanth](https://linkedin.com/in/ache-prashanth)
 
 ---
@@ -36,20 +40,29 @@
 
 ## 🚀 Featured Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| Multi-Disease Prediction | ML prediction interface for multiple disease datasets | Python, ML, Streamlit |
-| Industrial Predictive Maintenance | Sensor-based equipment condition monitoring prototype | ESP32, Embedded C/C++, IoT |
-| Motion Detection Security | Detects movement in video using frame differences | Python, OpenCV |
-| Currency Recognition | ESP32-CAM currency recognition prototype | ESP32-CAM, Edge Impulse |
+### 🩺 Multi-Disease Prediction System
+- Machine Learning-based prediction system for multiple disease datasets
+- Technologies: Python, Streamlit, TensorFlow, Scikit-learn
+
+### 🏭 Industrial Predictive Maintenance
+- Sensor-based equipment monitoring and condition tracking prototype
+- Technologies: ESP32, Embedded C/C++, IoT Sensors
+
+### 🎥 Motion Detection Security System
+- Detects motion using video frame differences
+- Technologies: Python, OpenCV
+
+### 💵 Currency Recognition
+- Currency recognition prototype using Edge AI
+- Technologies: ESP32-CAM, Edge Impulse
 
 ---
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=prashanth-a8074&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prashanth-a8074&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=prashanth-a8074&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=prashanth-a8074&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
 </p>
 
 <p align="center">
@@ -61,7 +74,9 @@
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=prashanth-a8074&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
+  <a href="https://github.com/prashanth-a8074">
+    <img src="https://img.shields.io/badge/GitHub-View%20My%20Achievements-8250DF?style=for-the-badge&logo=github" alt="GitHub Achievements" />
+  </a>
 </p>
 
 ---
@@ -69,11 +84,7 @@
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prashanth-a8074/prashanth-a8074/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prashanth-a8074/prashanth-a8074/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/prashanth-a8074/prashanth-a8074/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/prashanth-a8074/prashanth-a8074/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
 </p>
 
 ---
@@ -87,6 +98,10 @@
   <a href="https://github.com/prashanth-a8074">
     <img src="https://img.shields.io/badge/GitHub-Follow-black?logo=github" alt="GitHub" />
   </a>
+  <a href="mailto:acheprashanth@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?logo=gmail" alt="Email" />
+  </a>
 </p>
 
 <h3 align="center">⭐ Thanks for visiting my profile! ⭐</h3>
+
