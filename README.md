@@ -46,33 +46,26 @@
 
 > Add direct repository links to each project when ready. Keep project descriptions accurate to what you implemented.
 
-## 📈 GitHub Analytics
-<div align="center">
+## 📊 GitHub Analytics
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=prashanth-a8074&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prashanth-a8074&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-<img src="https://streak-stats.demolab.com?user=prashanth-a8074&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=prashanth-a8074&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prashanth-a8074&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top Languages" />
+</p>
 
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=prashanth-a8074&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
 
 ## 🏆 GitHub Trophies
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=prashanth-a8074&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies" />
-</div>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=prashanth-a8074&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
+</p>
 
 ## 🐍 Contribution Snake
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prashanth-a8074/prashanth-a8074/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prashanth-a8074/prashanth-a8074/output/github-contribution-grid-snake.svg" />
-  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/prashanth-a8074/prashanth-a8074/output/github-contribution-grid-snake.svg" />
-</picture>
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/prashanth-a8074/prashanth-a8074/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
+</p>
 
-<div align="center">
-
-### 💡 Learn • Build • Innovate
-
-![Profile Views](https://komarev.com/ghpvc/?username=prashanth-a8074&style=flat-square&color=38BDF8)
-
-</div>
