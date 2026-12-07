@@ -6,10 +6,10 @@
 
 ## Footer
 
+
+
 ### Contribution Snake Animation
-
 ![Snake animation](https://raw.githubusercontent.com/prashanth-a8074/prashanth-a8074/output/github-snake-dark.svg)
-
 > **To activate the snake animation:** Add a `.github/workflows/snake.yml` workflow using `Platane/snk@v3` that outputs `dist/github-snake-dark.svg` (with `?palette=github-dark`) to the `output` branch, enable **Read and write permissions** under *Settings → Actions → General → Workflow permissions*, and run the workflow once so the SVG is generated on the `output` branch.
 
 ### GitHub Stats
