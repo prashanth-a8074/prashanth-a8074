@@ -1,7 +1,21 @@
 ## Latest Blog Posts
 
 *Coming soon-automated GitHub Actions*
+### Engineering Snapshot
 
+| Focus Area | Active Build | Core Stack | Status |
+| :--- | :--- | :--- | :--- |
+| **Applied ML** | [Multi-Disease-Prediction-System](https://github.com/prashanth-a8074/Multi-Disease-Prediction-System) | Python, Scikit-learn, Streamlit | Active |
+| **Profile Automation** | [prashanth-a8074](https://github.com/prashanth-a8074/prashanth-a8074) | GitHub Actions, `Platane/snk@v3` | Live |
+| **Hardware & IoT** | Embedded & Sensor Prototypes | C, MATLAB, Microcontrollers | Ongoing |
+<details>
+<summary><strong>🔬 What I'm Focusing On (ECE + Applied AI)</strong></summary>
+
+* **Embedded & Signal Workflows:** Translating signal processing and hardware concepts into reproducible Python and MATLAB workflows.
+* **Practical ML Apps:** Packaging multi-class/multi-condition prediction models into accessible web interfaces.
+* **Automated Dev Workflows:** Using scheduled GitHub Actions to keep profile visuals and assets up to date automatically.
+
+</details>
 ---
 
 ## Footer
