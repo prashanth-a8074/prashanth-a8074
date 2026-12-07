@@ -1,4 +1,4 @@
-# Hi, I'm Ache.Prashanth (`prashanth-a8074`) 👋
+# Hi, I'm Ache.Prashanth (`prashanth-a8074`) 
 
 4th-year B.Tech ECE student building practical hardware, IoT, signal/simulation workflows, and applied ML tools in **Python**, **MATLAB**, and **C**.
 
