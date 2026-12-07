@@ -1,6 +1,11 @@
-## Latest Blog Posts
+# Hi, I'm Ache.Prashanth (`prashanth-a8074`) 👋
 
-*Coming soon-automated GitHub Actions*
+4th-year B.Tech ECE student building practical hardware, IoT, signal/simulation workflows, and applied ML tools in **Python**, **MATLAB**, and **C**.
+
+[Engineering Snapshot](#engineering-snapshot) • [Contribution Snake](#contribution-snake-animation) • [GitHub Stats](#github-stats) • [Let's Connect](#lets-connect)
+
+---
+
 ### Engineering Snapshot
 
 | Focus Area | Active Build | Core Stack | Status |
@@ -8,6 +13,7 @@
 | **Applied ML** | [Multi-Disease-Prediction-System](https://github.com/prashanth-a8074/Multi-Disease-Prediction-System) | Python, Scikit-learn, Streamlit | Active |
 | **Profile Automation** | [prashanth-a8074](https://github.com/prashanth-a8074/prashanth-a8074) | GitHub Actions, `Platane/snk@v3` | Live |
 | **Hardware & IoT** | Embedded & Sensor Prototypes | C, MATLAB, Microcontrollers | Ongoing |
+
 <details>
 <summary><strong>🔬 What I'm Focusing On (ECE + Applied AI)</strong></summary>
 
@@ -16,20 +22,19 @@
 * **Automated Dev Workflows:** Using scheduled GitHub Actions to keep profile visuals and assets up to date automatically.
 
 </details>
+
 ---
 
-## Footer
-
-
-
 ### Contribution Snake Animation
+
 ![Snake animation](https://raw.githubusercontent.com/prashanth-a8074/prashanth-a8074/output/github-snake-dark.svg)
-> **To activate the snake animation:** Add a `.github/workflows/snake.yml` workflow using `Platane/snk@v3` that outputs `dist/github-snake-dark.svg` (with `?palette=github-dark`) to the `output` branch, enable **Read and write permissions** under *Settings → Actions → General → Workflow permissions*, and run the workflow once so the SVG is generated on the `output` branch.
 
 ### GitHub Stats
 
 ![Prashanth's GitHub Stats](https://github-stats-extended.vercel.app/api?username=prashanth-a8074&show_icons=true&theme=radical)
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=prashanth-a8074&layout=compact&theme=radical)
+
+---
 
 ### Let's Connect
 
