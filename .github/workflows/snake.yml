@@ -12,15 +12,16 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Generate snake SVG and push to output branch
+      - name: Generate snake SVG
         uses: Platane/snk@v3
         with:
           github_user_name: prashanth-a8074
           outputs: |
             dist/github-snake-dark.svg?palette=github-dark
       - name: Push to output branch
-        uses: crazy-max/ghaction-github-pages@v4
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          target_branch: output
-          build_dir: dist
           github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: output
+          force_orphan: true
