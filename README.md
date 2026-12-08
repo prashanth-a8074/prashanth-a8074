@@ -81,10 +81,10 @@
 
 ---
 
-## 🐍 Contribution Snake
+## 🐍 GitHub Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/prashanth-a8074/prashanth-a8074/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/prashanth-a8074/prashanth-a8074/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%">
 </p>
 
 ---
